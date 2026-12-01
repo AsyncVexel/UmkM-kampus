@@ -1,0 +1,6 @@
+streamlit>=1.67,<2.0
+streamlit-folium>=0.20,<1.0
+folium>=0.16,<1.0
+pandas>=2.0,<3.0
+numpy>=1.26,<3.0
+scikit-learn>=1.4,<2.0
